@@ -71,7 +71,7 @@ jobs:
 
       - name: Upload Windows build artifact
         if: matrix.os == 'windows-latest'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: doda-vanta-windows-dist
           path: |
