@@ -1,6 +1,6 @@
 {
   "name": "doda-vanta",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "doda-vanta — Matte Z-Black floating Windows command capsule for files, Wi-Fi drop, offline OCR, smart clipboard, PC rescue, per-app audio, and instant GIF/MP4 capture.",
   "author": "doda-vanta",
   "license": "MIT",
@@ -23,12 +23,8 @@
     "dist:win": "npm run build && electron-builder --win nsis portable"
   },
   "dependencies": {
-    "framer-motion": "^12.6.0",
-    "lucide-react": "^0.487.0",
     "pdf-lib": "^1.17.1",
     "qrcode": "^1.5.4",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
     "sharp": "^0.33.5",
     "zod": "^3.24.2"
   },
@@ -45,8 +41,12 @@
     "electron-builder": "^26.18.0",
     "eslint": "^9.22.0",
     "eslint-plugin-react-hooks": "^5.2.0",
+    "framer-motion": "^12.6.0",
+    "lucide-react": "^0.487.0",
     "postcss": "^8.5.3",
     "prettier": "^3.5.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.2",
     "typescript-eslint": "^8.26.1",

@@ -1,14 +1,29 @@
 appId: dev.doda.vanta
 productName: doda-vanta
+asar: true
+compression: maximum
+removePackageScripts: true
+electronLanguages:
+  - en-US
 directories:
   output: release
   buildResources: assets
 files:
   - dist/**/*
   - dist-electron/**/*
-  - native/**/*
-  - assets/**/*
+  - assets/vanta.png
+  - assets/tray.png
   - package.json
+  - '!**/*.map'
+  - '!**/*.d.ts'
+  - '!**/*.md'
+  - '!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}'
+  - '!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}'
+  - '!**/node_modules/pdf-lib/ts*'
+  - '!**/node_modules/pdf-lib/src*'
+asarUnpack:
+  - '**/node_modules/sharp/**/*'
+  - '**/node_modules/@img/**/*'
 extraResources:
   - from: native
     to: native

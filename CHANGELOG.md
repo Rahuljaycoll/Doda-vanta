@@ -3,6 +3,12 @@
 All notable changes to **doda-vanta** are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2027-01-02
+
+### Changed
+- Optimized Electron packaging (`compression: maximum`, `electronLanguages: ['en-US']`, removed duplicate `native/` inside `app.asar`, and unpacked `sharp`/`@img` cleanly).
+- Moved frontend-only packages (`react`, `react-dom`, `framer-motion`, `lucide-react`) to `devDependencies` since Vite bundles them into `dist/`, saving ~44 MB from `app.asar`.
+
 ## [1.0.0] - 2027-01-02
 
 ### Added
