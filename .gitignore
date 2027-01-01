@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist/
+dist-electron/
+release/
+assets/generated/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Local environment & IDE overrides
+.env
+.env.*
+.vscode/*
+!.vscode/extensions.json
+.idea/
